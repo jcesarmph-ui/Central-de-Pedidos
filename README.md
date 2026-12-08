@@ -65,7 +65,7 @@ tracking deadlines depended on each person remembering to check their own sheet.
 
 ```mermaid
 mindmap
-  root((Central de Pedidos))
+  root((Order Hub))
     Calendar
       Month calendar
       Colors by deadline
