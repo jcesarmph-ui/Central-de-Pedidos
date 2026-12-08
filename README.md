@@ -4,7 +4,7 @@
   <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Português-clique_para_ler_→-2EA043?style=for-the-badge" alt="Ler em português"/></a>
 </p>
 
-# Central de Pedidos
+# Order Hub
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
