@@ -1,10 +1,10 @@
 <p align="center">
   <b>🌐 Choose your language · Escolha o idioma</b><br/><br/>
-  <img src="https://img.shields.io/badge/✓_English-current-1F6FEB?style=for-the-badge" alt="English (current)"/>
-  <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Português-clique_para_ler_→-2EA043?style=for-the-badge" alt="Ler em português"/></a>
+  <img src="https://img.shields.io/badge/✓_Português-atual-1F6FEB?style=for-the-badge" alt="Português (atual)"/>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-read_in_English_→-2EA043?style=for-the-badge" alt="Read in English"/></a>
 </p>
 
-# Order Hub
+# Central de Pedidos
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -19,181 +19,193 @@
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/area-sales_and_production-blue?style=flat-square" alt="Area"/>
-  <img src="https://img.shields.io/badge/type-desktop_application-orange?style=flat-square" alt="Type"/>
-  <img src="https://img.shields.io/badge/focus-UX-purple?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/tests-83_passing-brightgreen?style=flat-square" alt="Tests"/>
-  <img src="https://img.shields.io/badge/language-en-green?style=flat-square" alt="Language"/>
-  <img src="https://img.shields.io/badge/version-0.6.1-blue?style=flat-square" alt="Version"/>
+  <img src="https://img.shields.io/badge/área-vendas_e_produção-blue?style=flat-square" alt="Área"/>
+  <img src="https://img.shields.io/badge/tipo-aplicação_desktop-orange?style=flat-square" alt="Tipo"/>
+  <img src="https://img.shields.io/badge/foco-UX-purple?style=flat-square" alt="Foco"/>
+  <img src="https://img.shields.io/badge/testes-83_passando-brightgreen?style=flat-square" alt="Testes"/>
+  <img src="https://img.shields.io/badge/idioma-pt--BR-green?style=flat-square" alt="Idioma"/>
+  <img src="https://img.shields.io/badge/versão-0.6.1-blue?style=flat-square" alt="Versão"/>
 </p>
 
 <p align="center">
-  Desktop application that brings the <b>customer orders</b> and the <b>cutting plans</b>
-  of the whole sales team into a single place — with a <b>visual calendar of delivery deadlines</b>,
-  automatically calculated balance to deliver, and colors that instantly show what is overdue,
-  what is due today and what has already been delivered.
+  Aplicativo desktop que reúne, num lugar só, os <b>pedidos de clientes</b> e os <b>planos de corte</b>
+  de toda a equipe de vendas — com uma <b>agenda visual dos prazos de entrega</b>, saldo a entregar
+  calculado sozinho e cores que mostram na hora o que está atrasado, o que vence hoje e o que já foi entregue.
 </p>
 
 <p align="center">
-  <a href="#-overview">Overview</a> •
-  <a href="#-in-numbers">Numbers</a> •
-  <a href="#-screens">Screens</a> •
-  <a href="#-features">Features</a> •
-  <a href="#️-architecture">Architecture</a> •
-  <a href="#️-how-it-was-built">Development</a> •
-  <a href="#-repository-structure">Structure</a>
+  <a href="#-visão-geral">Visão Geral</a> •
+  <a href="#-em-números">Números</a> •
+  <a href="#-telas">Telas</a> •
+  <a href="#-funcionalidades">Funcionalidades</a> •
+  <a href="#️-arquitetura">Arquitetura</a> •
+  <a href="#️-como-foi-desenvolvido">Desenvolvimento</a> •
+  <a href="#-estrutura-do-repositório">Estrutura</a>
 </p>
 
 ---
 
-## 📌 Overview
+## 📌 Visão Geral
 
-In a steel cutting and sales company (coils, rolls and sheets), each salesperson recorded
-**orders** (already-cut material, in stock) and **cutting plans** (the service of cutting a
-coil for the customer) in **separate spreadsheets**. Nobody saw what the others were doing, and
-tracking deadlines depended on each person remembering to check their own sheet.
+Numa empresa de corte e venda de aço (bobinas, rolos e chapas), cada vendedor registrava os
+**pedidos** (material já cortado, em estoque) e os **planos de corte** (serviço de cortar uma
+bobina para o cliente) em **planilhas separadas**. Ninguém via o que o outro estava fazendo, e o
+acompanhamento dos prazos dependia de cada um lembrar de olhar a sua.
 
-| ❌ Problem | 💡 Solution | ✅ Result |
+| ❌ Problema | 💡 Solução | ✅ Resultado |
 |---|---|---|
-| One spreadsheet per salesperson, with no link between them | A single program in a shared network folder, used by everyone at the same time | Everyone sees everything, with a filter by salesperson |
-| Deadlines scattered across table rows | **Calendar** view with colors by deadline status | Overdue items and today's deliveries stand out |
-| "Still to deliver" calculated by hand | Deliveries entered in kg; the balance is calculated automatically | A delivered item gets a green ✔ and the order becomes **Fulfilled** |
-| Repeated typing and names written in different ways | TODAY button, customer with suggestions, "copy item from above", order with several items | Less typing and standardized data |
-| No way to know who recorded each row | Name taken from the Windows user, with no typing | Each record shows the salesperson |
-| Two people editing the same spreadsheet row | **Lock per order/plan**: the colleague sees who is editing | Nothing is lost to overwriting |
-| A row deleted by accident disappeared forever | **Recycle bin** with restore and permanent delete | Safe deletion |
+| Uma planilha por vendedor, sem ligação entre elas | Um programa único numa pasta da rede, usado por todos ao mesmo tempo | Todos veem tudo, com filtro por vendedor |
+| Prazos espalhados em linhas de tabela | **Agenda** em forma de calendário, com cores por situação do prazo | Atrasados e entregas do dia saltam aos olhos |
+| "Falta entregar" calculado à mão | Entregas lançadas em kg; o saldo é calculado sozinho | Item entregue ganha um ✔ verde e o pedido vira **Atendido** |
+| Digitação repetida e nomes escritos de jeitos diferentes | Botão HOJE, cliente com sugestões, "copiar item de cima", pedido com vários itens | Menos digitação e dados padronizados |
+| Não se sabia quem registrou cada linha | Nome tirado do usuário do Windows, sem digitar | Cada registro mostra o vendedor |
+| Duas pessoas mexendo na mesma linha da planilha | **Trava por pedido/plano**: o colega vê quem está editando | Nada se perde por gravação em cima |
+| Linha apagada sem querer sumia para sempre | **Lixeira** com restaurar e excluir de vez | Exclusão segura |
 
 ```mermaid
 mindmap
-  root((Order Hub))
-    Calendar
-      Month calendar
-      Colors by deadline
-      Overdue and next 7 days
-      Total kg per day
-    Orders
-      Several items per order
-      Roll or sheet with dimensions
-      Deliveries and automatic balance
-      Price per kg per item
-    Cutting plans
-      Mother coil
-      Lot and item
-      Critical flag
-    Team
-      Automatic name
-      Filter by salesperson
-      Lock per record
-      Recycle bin
-    For each person
-      Light and dark mode
+  root((Central de Pedidos))
+    Agenda
+      Calendário do mês
+      Cores pelo prazo
+      Atrasados e próximos 7 dias
+      Total de kg por dia
+    Pedidos
+      Vários itens por pedido
+      Rolo ou chapa com medidas
+      Entregas e saldo automático
+      Preço do kg por item
+    Planos de corte
+      Bobina mãe
+      Lote e item
+      Marcação de crítico
+    Equipe
+      Nome automático
+      Filtro por vendedor
+      Trava por registro
+      Lixeira
+    Para cada pessoa
+      Modo claro e escuro
 ```
 
-**Goals:** give the whole team the same view of commitments, reduce forgotten overdue items and
-take repetitive work off the sales staff.
+**Objetivos:** dar a toda a equipe a mesma visão dos compromissos, reduzir atrasos esquecidos e
+tirar trabalho repetitivo de quem vende.
 
-## 📊 In numbers
+---
 
-| Indicator | Value |
+## ⏱️ Impacto: antes × depois
+
+| Tarefa | ⏳ Antes | ⚡ Depois | 📉 Ganho |
+|---|---|---|---|
+| Integração de pedidos e planos de corte | Planilhas separadas, uma por vendedor, sem ligação | Programa único na rede, usado por todos ao mesmo tempo | 🔗 Dados integrados |
+| Visualização dos pedidos e prazos | Cada um precisava lembrar de olhar a sua planilha | **Agenda** em calendário com cores pelo prazo, saldo calculado sozinho e filtro por vendedor | 👁️ Atrasos e entregas do dia saltam aos olhos |
+
+> Sem tempo medido: o ganho aqui é de **qualidade, visibilidade e integração**.
+
+---
+
+## 📊 Em números
+
+| Indicador | Valor |
 |---|---|
-| ✅ Automated tests | **83** (rules, database and window) |
-| 🧾 Lines of code | **~2,900** in the program + **~750** of tests |
+| ✅ Testes automáticos | **83** (regras, banco e janela) |
+| 🧾 Linhas de código | **~2.900** no programa + **~750** de testes |
 | 🔀 Pull requests | **8** |
-| 🧭 Phases delivered | **6** (0.1 to 0.6) |
-| 🏷️ Current version | **0.6.1** |
-| 🖼️ Icons | Material Symbols, each one chosen from a preview image |
+| 🧭 Fases entregues | **6** (0.1 a 0.6) |
+| 🏷️ Versão atual | **0.6.1** |
+| 🖼️ Ícones | Material Symbols, todos escolhidos por foto |
 
-## 📸 Screens
+## 📸 Telas
 
 <p align="center">
-  <img src="docs/telas/01_agenda.png" alt="Deadline calendar" width="100%"/><br/>
-  <i>Calendar: the whole month with colors by deadline, overdue items and next 7 days alongside</i>
+  <img src="docs/telas/01_agenda.png" alt="Agenda dos prazos" width="100%"/><br/>
+  <i>Agenda: o mês inteiro com cores por prazo, atrasados e próximos 7 dias ao lado</i>
 </p>
 
 | | |
 |---|---|
-| <img src="docs/telas/02_pedidos.png" alt="Order list"/><br/><i>Orders: balance, next deadline and status of each one</i> | <img src="docs/telas/03_pedido.png" alt="Order with several items"/><br/><i>Order with several items and automatically calculated balance</i> |
-| <img src="docs/telas/04_planos.png" alt="Cutting plans"/><br/><i>Cutting plans with mother coil, lot and critical items</i> | <img src="docs/telas/05_agenda_claro.png" alt="Calendar in light mode"/><br/><i>Light mode, chosen by each person</i> |
+| <img src="docs/telas/02_pedidos.png" alt="Lista de pedidos"/><br/><i>Pedidos: falta, próximo prazo e situação de cada um</i> | <img src="docs/telas/03_pedido.png" alt="Pedido com vários itens"/><br/><i>Pedido com vários itens e saldo calculado sozinho</i> |
+| <img src="docs/telas/04_planos.png" alt="Planos de corte"/><br/><i>Planos de corte com bobina mãe, lote e críticos</i> | <img src="docs/telas/05_agenda_claro.png" alt="Agenda no modo claro"/><br/><i>Modo claro, escolhido por cada pessoa</i> |
 
 <p align="center">
-  <img src="docs/telas/07_plano_claro.png" alt="Cutting plan" width="70%"/><br/>
-  <i>Cutting plan form</i>
+  <img src="docs/telas/07_plano_claro.png" alt="Plano de corte" width="70%"/><br/>
+  <i>Cadastro do plano de corte</i>
 </p>
 
-## ✨ Features
+## ✨ Funcionalidades
 
-- [x] Month **calendar** with per-day labels (order and plan), total kg of the day and a column of
-      **overdue** items and the **next 7 days**; clicking opens the record
-- [x] Colors by deadline: 🔴 overdue · 🟡 today/tomorrow · neutral on schedule · 🟢 delivered
-- [x] **Orders with several items**: code, roll or sheet, thickness, width, length (hidden for
-      rolls), quantity, in stock, deadline, 1st and 2nd delivery, **automatic balance** and price per kg per item
-- [x] **Cutting plans**: customer, item, lot, description, mother coil, quantity, delivery, critical and in stock
-- [x] **Fulfilled / Open** status (an order with everything delivered becomes fulfilled automatically)
-- [x] **Customer with suggestions** while typing and confirmation before creating a new customer
-- [x] **TODAY** button, calendar on every date field and "copy item from above"
-- [x] **Automatic salesperson name** from the Windows user (`joao.silva` → **JOAO**)
-- [x] **"Registered by" filter** applied to all tabs
-- [x] **Lock per order/plan**: whoever tries to open what another person is editing sees a notice with the name
-- [x] **Recycle bin** with restore and permanent delete
-- [x] **Navy blue** theme in **light and dark mode**, chosen and remembered per person
-- [x] Search by customer, number, code, dimension, lot or coil
+- [x] **Agenda** do mês com etiquetas por dia (pedido e plano), total de kg do dia e coluna de
+      **atrasados** e **próximos 7 dias**; clicar abre o registro
+- [x] Cores pelo prazo: 🔴 atrasado · 🟡 hoje/amanhã · neutro no prazo · 🟢 entregue
+- [x] **Pedidos com vários itens**: código, rolo ou chapa, espessura, largura, comprimento (some no
+      rolo), quantidade, em estoque, prazo, 1ª e 2ª entrega, **falta automática** e preço do kg por item
+- [x] **Planos de corte**: cliente, item, lote, descrição, bobina mãe, quantidade, entrega, crítico e em estoque
+- [x] Situação **Atendido / Em aberto** (o pedido com tudo entregue fica atendido sozinho)
+- [x] **Cliente com sugestões** enquanto digita e confirmação antes de criar um cliente novo
+- [x] Botão **HOJE**, calendário em todo campo de data e "copiar item de cima"
+- [x] **Nome do vendedor automático** a partir do usuário do Windows (`joao.silva` → **JOAO**)
+- [x] **Filtro "Registrado por"** valendo para todas as abas
+- [x] **Trava por pedido/plano**: quem tenta abrir o que outro edita vê um aviso com o nome
+- [x] **Lixeira** com restaurar e excluir de vez
+- [x] Tema **azul-marinho** em modo **claro e escuro**, escolhido e lembrado por pessoa
+- [x] Pesquisa por cliente, número, código, medida, lote ou bobina
 
-## 🎨 How the calendar decides the color
+## 🎨 Como a agenda decide a cor
 
 ```mermaid
 flowchart TD
-    A[Record with deadline] --> B{Everything delivered<br/>or fulfilled?}
-    B -- yes --> V[🟢 Green: delivered]
-    B -- no --> C{Deadline already passed?}
-    C -- yes --> R[🔴 Red: overdue]
-    C -- no --> D{Due today<br/>or tomorrow?}
-    D -- yes --> Y[🟡 Yellow: attention]
-    D -- no --> N[Neutral: on schedule]
+    A[Registro com prazo] --> B{Tudo entregue<br/>ou atendido?}
+    B -- sim --> V[🟢 Verde: entregue]
+    B -- não --> C{Prazo já passou?}
+    C -- sim --> R[🔴 Vermelho: atrasado]
+    C -- não --> D{Vence hoje<br/>ou amanhã?}
+    D -- sim --> Y[🟡 Amarelo: atenção]
+    D -- não --> N[Neutro: no prazo]
 ```
 
-## 🏗️ Architecture
+## 🏗️ Arquitetura
 
 ```mermaid
 flowchart LR
-    A[Interface<br/>PySide6] --> B[Rules<br/>deadlines, balance, calendar, salesperson]
-    B --> C[Data<br/>SQLite repository]
-    C --> D[(Database in the<br/>network folder)]
+    A[Interface<br/>PySide6] --> B[Regras<br/>prazos, saldo, agenda, vendedor]
+    B --> C[Dados<br/>repositório SQLite]
+    C --> D[(Banco na<br/>pasta da rede)]
 ```
 
-Independent layers: the business rules know nothing about the screen. The program lives in a
-**shared network folder**, with no server, and the salespeople write at the same time — with a
-lock **per order**: if someone is editing an order, the colleague sees who it is and waits. The
-lock is released automatically if the editor's program closes or stops responding.
+Camadas independentes: a regra de negócio não conhece a tela. O programa fica numa **pasta comum
+da rede**, sem servidor, e os vendedores gravam ao mesmo tempo — com uma trava **por pedido**:
+se alguém está editando um pedido, o colega vê quem é e espera. A trava solta sozinha se o
+programa de quem editava fechar ou parar de responder.
 
 ```mermaid
 flowchart TB
-    subgraph Rede[Shared network folder]
-      EXE[Program] --- DB[(SQLite database<br/>traditional journal + busy_timeout)]
+    subgraph Rede[Pasta comum da rede]
+      EXE[Programa] --- DB[(Banco SQLite<br/>journal tradicional + busy_timeout)]
     end
-    V1[Salesperson 1] --> EXE
-    V2[Salesperson 2] --> EXE
-    V3[Salesperson 3] --> EXE
+    V1[Vendedor 1] --> EXE
+    V2[Vendedor 2] --> EXE
+    V3[Vendedor 3] --> EXE
 ```
 
-| Technology | Use in the project |
+| Tecnologia | Aplicação no projeto |
 |---|---|
-| **Python 3.12+** | Language of the whole program |
-| **PySide6 (Qt)** | Windows, tabs, calendar, date picker and light/dark theme |
-| **SQLite** | Single-file database in the network folder, with short transactions |
-| **Material Symbols** | Icons (Apache 2.0 license, `LICENSE` file included) |
-| **pytest** | Automated tests, including the window without showing it on screen |
-| **Ruff** | Code standardization |
-| **Claude Code** | AI-assisted development, step by step |
+| **Python 3.12+** | Linguagem de todo o programa |
+| **PySide6 (Qt)** | Janelas, abas, agenda, calendário e tema claro/escuro |
+| **SQLite** | Banco de dados num arquivo, na pasta da rede, com transações curtas |
+| **Material Symbols** | Ícones (licença Apache 2.0, arquivo `LICENSE` junto) |
+| **pytest** | Testes automáticos, inclusive da janela sem abrir na tela |
+| **Ruff** | Padronização do código |
+| **Claude Code** | Desenvolvimento assistido por IA, passo a passo |
 
-## 🗃️ Data model
+## 🗃️ Modelo de dados
 
 ```mermaid
 erDiagram
-    CLIENTES ||--o{ PEDIDOS : "places"
-    CLIENTES ||--o{ PLANOS : "requests"
-    PEDIDOS ||--|{ ITENS_PEDIDO : "has"
-    TRAVAS }o--|| PEDIDOS : "protects"
-    TRAVAS }o--|| PLANOS : "protects"
+    CLIENTES ||--o{ PEDIDOS : "faz"
+    CLIENTES ||--o{ PLANOS : "pede"
+    PEDIDOS ||--|{ ITENS_PEDIDO : "tem"
+    TRAVAS }o--|| PEDIDOS : "protege"
+    TRAVAS }o--|| PLANOS : "protege"
     PEDIDOS {
         date data
         text cliente
@@ -236,58 +248,58 @@ erDiagram
     }
 ```
 
-Deletion is **logical**: the record receives a deletion date and goes to the Recycle bin.
+Exclusão é **lógica**: o registro ganha a data de exclusão e vai para a Lixeira.
 
-## 🛠️ How it was built
+## 🛠️ Como foi desenvolvido
 
-- **AI-assisted** development (Claude Code), one step at a time, with a branch and pull request.
-- **Automated tests** from day one; the tests never change the real preferences of whoever runs them.
-- **Semantic versioning**: `0.x` for each phase, a Git tag per version.
-- **Every icon and every screen approved from a preview image** before being included.
-- Settings of each installation (customer and salesperson lists) live in the data folder, separate from the code.
+- Desenvolvimento **assistido por IA (Claude Code)**, uma etapa por vez, com branch e pull request.
+- **Testes automáticos** desde o primeiro dia; os testes nunca alteram as preferências reais de quem roda.
+- **Versionamento semântico**: `0.x` a cada fase, tag Git por versão.
+- **Cada ícone e cada tela aprovados por foto** antes de entrar.
+- Configurações de cada instalação (listas de clientes e vendedores) ficam na pasta de dados, separadas do código.
 
 <details>
-<summary><b>🗺️ Roadmap</b></summary>
+<summary><b>🗺️ Roteiro</b></summary>
 
-- [x] **0.1** — Foundation: window, tabs, light/dark theme, salesperson name
-- [x] **0.2** — Orders with items, deliveries and balance
-- [x] **0.3** — Cutting plans
-- [x] **0.4** — Visual deadline calendar
-- [x] **0.5** — Filter by salesperson, Recycle bin and lock per order
-- [x] **0.6** — Fulfilled / Open status and In stock field
+- [x] **0.1** — Base: janela, abas, tema claro/escuro, nome do vendedor
+- [x] **0.2** — Pedidos com itens, entregas e saldo
+- [x] **0.3** — Planos de corte
+- [x] **0.4** — Agenda visual dos prazos
+- [x] **0.5** — Filtro por vendedor, Lixeira e trava por pedido
+- [x] **0.6** — Situação Atendido / Em aberto e campo Em estoque
 
 </details>
 
 <details>
-<summary><b>📜 History of the phases</b></summary>
+<summary><b>📜 História das fases</b></summary>
 
-| Phase | What was added |
+| Fase | O que entrou |
 |---|---|
-| 0.1 | Window with tabs, navy blue light/dark theme, automatic salesperson name |
-| 0.2 | Order with several items, roll/sheet, deliveries, automatic balance, customer with suggestions |
-| 0.3 | Cutting plan with mother coil, lot, critical flag |
-| 0.4 | Month calendar, colors by deadline, overdue and next 7 days |
-| 0.5 | Recycle bin, lock per order/plan, "Registered by" filter |
-| 0.6 | Fulfilled / Open (automatic when everything is delivered), In stock (kg) |
+| 0.1 | Janela com abas, tema azul-marinho claro/escuro, nome automático do vendedor |
+| 0.2 | Pedido com vários itens, rolo/chapa, entregas, falta automática, cliente com sugestões |
+| 0.3 | Plano de corte com bobina mãe, lote, crítico |
+| 0.4 | Agenda do mês, cores pelo prazo, atrasados e próximos 7 dias |
+| 0.5 | Lixeira, trava por pedido/plano, filtro "Registrado por" |
+| 0.6 | Atendido / Em aberto (automático quando tudo é entregue), Em estoque (kg) |
 
 </details>
 
-## 📁 Repository structure
+## 📁 Estrutura do repositório
 
 ```
 src/planos_pedidos/
-├── interface/   screens (calendar, orders, plans, recycle bin), theme and icons
-├── regras/      business rules (deadlines, balance, calendar, salesperson name)
-└── dados/       SQLite database repository
-tests/           automated tests (rules, database and window)
-docs/telas/      screenshots with fictional data
+├── interface/   telas (agenda, pedidos, planos, lixeira), tema e ícones
+├── regras/      regras de negócio (prazos, saldo, agenda, nome do vendedor)
+└── dados/       repositório do banco SQLite
+tests/           testes automáticos (regras, banco e janela)
+docs/telas/      fotos com dados fictícios
 ```
 
-## 💼 Skills
+## 💼 Competências
 
-Python · Desktop interfaces with Qt · SQLite over a network ·
-Automated testing · Git and GitHub · AI-assisted development
+Python · Interfaces desktop com Qt · SQLite em rede · Testes automáticos ·
+Git e GitHub · Desenvolvimento com IA
 
 ---
 
-<p align="center"><b>A program built around the people who will use it: fewer scattered spreadsheets, more deadlines met.</b></p>
+<p align="center"><b>Um programa feito a partir de quem vai usar: menos planilhas espalhadas, mais prazos cumpridos.</b></p>
