@@ -4,7 +4,12 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-read_in_English_→-2EA043?style=for-the-badge" alt="Read in English"/></a>
 </p>
 
-# Central de Pedidos
+<img width="100%" src="docs/img/cd_pt_hero.svg" alt="Central de Pedidos"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=O+m%C3%AAs+inteiro+com+cores+por+prazo%3BAtrasados+e+pr%C3%B3ximos+7+dias+ao+lado%3BPlanos+de+corte+com+bobina+m%C3%A3e+e+lote%3BV%C3%A1rios+vendedores+escrevendo+ao+mesmo+tempo" alt=""/>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -45,6 +50,8 @@
 
 ---
 
+<img width="100%" src="docs/img/cd_pt_sec_1.svg" alt=""/>
+
 ## 📌 Visão Geral
 
 Numa empresa de corte e venda de aço (bobinas, rolos e chapas), cada vendedor registrava os
@@ -63,6 +70,7 @@ acompanhamento dos prazos dependia de cada um lembrar de olhar a sua.
 | Linha apagada sem querer sumia para sempre | **Lixeira** com restaurar e excluir de vez | Exclusão segura |
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
 mindmap
   root((Central de Pedidos))
     Agenda
@@ -93,6 +101,8 @@ tirar trabalho repetitivo de quem vende.
 
 ---
 
+<img width="100%" src="docs/img/cd_pt_sec_2.svg" alt=""/>
+
 ## ⏱️ Impacto: antes × depois
 
 | Tarefa | ⏳ Antes | ⚡ Depois | 📉 Ganho |
@@ -104,7 +114,17 @@ tirar trabalho repetitivo de quem vende.
 
 ---
 
+<img width="100%" src="docs/img/cd_pt_sec_3.svg" alt=""/>
+
 ## 📊 Em números
+
+<table>
+<tr><td width="25%"><img src="docs/img/cd_pt_card_1.svg" alt="83 Testes automáticos"/></td><td width="25%"><img src="docs/img/cd_pt_card_2.svg" alt="~2.900 Linhas de código"/></td><td width="25%"><img src="docs/img/cd_pt_card_3.svg" alt="8 Pull requests"/></td><td width="25%"><img src="docs/img/cd_pt_card_4.svg" alt="6 Fases entregues"/></td></tr>
+<tr><td width="25%"><img src="docs/img/cd_pt_card_5.svg" alt="0.6.1 Versão atual"/></td></tr>
+</table>
+
+<details>
+<summary><b>📋 Ver todos os números com explicação</b></summary>
 
 | Indicador | Valor |
 |---|---|
@@ -115,22 +135,57 @@ tirar trabalho repetitivo de quem vende.
 | 🏷️ Versão atual | **0.6.1** |
 | 🖼️ Ícones | Material Symbols, todos escolhidos por foto |
 
+</details>
+
+<img width="100%" src="docs/img/cd_pt_sec_4.svg" alt=""/>
+
 ## 📸 Telas
 
 <p align="center">
-  <img src="docs/telas/01_agenda.png" alt="Agenda dos prazos" width="100%"/><br/>
-  <i>Agenda: o mês inteiro com cores por prazo, atrasados e próximos 7 dias ao lado</i>
+  <img width="100%" src="docs/img/cd_pt_tela_1.svg" alt="Agenda dos prazos"/><br/>
+  <img width="100%" src="docs/telas/01_agenda.png" alt="Agenda dos prazos"/><br/>
+  <sub><i>Agenda: o mês inteiro com cores por prazo, atrasados e próximos 7 dias ao lado</i></sub>
 </p>
-
-| | |
-|---|---|
-| <img src="docs/telas/02_pedidos.png" alt="Lista de pedidos"/><br/><i>Pedidos: falta, próximo prazo e situação de cada um</i> | <img src="docs/telas/03_pedido.png" alt="Pedido com vários itens"/><br/><i>Pedido com vários itens e saldo calculado sozinho</i> |
-| <img src="docs/telas/04_planos.png" alt="Planos de corte"/><br/><i>Planos de corte com bobina mãe, lote e críticos</i> | <img src="docs/telas/05_agenda_claro.png" alt="Agenda no modo claro"/><br/><i>Modo claro, escolhido por cada pessoa</i> |
 
 <p align="center">
-  <img src="docs/telas/07_plano_claro.png" alt="Plano de corte" width="70%"/><br/>
-  <i>Cadastro do plano de corte</i>
+  <img width="100%" src="docs/img/cd_pt_tela_2.svg" alt="Lista de pedidos"/><br/>
+  <img width="100%" src="docs/telas/02_pedidos.png" alt="Lista de pedidos"/><br/>
+  <sub><i>Pedidos: falta, próximo prazo e situação de cada um</i></sub>
 </p>
+
+<p align="center">
+  <img width="100%" src="docs/img/cd_pt_tela_3.svg" alt="Pedido com vários itens"/><br/>
+  <img width="100%" src="docs/telas/03_pedido.png" alt="Pedido com vários itens"/><br/>
+  <sub><i>Pedido com vários itens e saldo calculado sozinho</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/cd_pt_tela_4.svg" alt="Planos de corte"/><br/>
+  <img width="100%" src="docs/telas/04_planos.png" alt="Planos de corte"/><br/>
+  <sub><i>Planos de corte com bobina mãe, lote e críticos</i></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/cd_pt_tela_5.svg" alt="Agenda no modo claro"/><br/>
+  <img width="100%" src="docs/telas/05_agenda_claro.png" alt="Agenda no modo claro"/><br/>
+  <sub><i>Modo claro, escolhido por cada pessoa</i></sub>
+</p>
+
+<details>
+<summary><b>🖼️ Mais 1 telas em tamanho grande</b></summary>
+
+<p align="center">
+  <img width="100%" src="docs/img/cd_pt_tela_6.svg" alt="Plano de corte"/><br/>
+  <img width="100%" src="docs/telas/07_plano_claro.png" alt="Plano de corte"/><br/>
+  <sub><i>Cadastro do plano de corte</i></sub>
+</p>
+
+</details>
+
+
+  
+
+<img width="100%" src="docs/img/cd_pt_sec_5.svg" alt=""/>
 
 ## ✨ Funcionalidades
 
@@ -150,9 +205,12 @@ tirar trabalho repetitivo de quem vende.
 - [x] Tema **azul-marinho** em modo **claro e escuro**, escolhido e lembrado por pessoa
 - [x] Pesquisa por cliente, número, código, medida, lote ou bobina
 
+<img width="100%" src="docs/img/cd_pt_sec_6.svg" alt=""/>
+
 ## 🎨 Como a agenda decide a cor
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
 flowchart TD
     A[Registro com prazo] --> B{Tudo entregue<br/>ou atendido?}
     B -- sim --> V[🟢 Verde: entregue]
@@ -161,15 +219,46 @@ flowchart TD
     C -- não --> D{Vence hoje<br/>ou amanhã?}
     D -- sim --> Y[🟡 Amarelo: atenção]
     D -- não --> N[Neutro: no prazo]
+    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    class A cor0
+    class B cor1
+    class V cor2
+    class C cor3
+    class R cor4
+    class D cor5
+    class Y cor6
+    class N cor7
 ```
+
+<img width="100%" src="docs/img/cd_pt_sec_7.svg" alt=""/>
 
 ## 🏗️ Arquitetura
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
 flowchart LR
     A[Interface<br/>PySide6] --> B[Regras<br/>prazos, saldo, agenda, vendedor]
     B --> C[Dados<br/>repositório SQLite]
     C --> D[(Banco na<br/>pasta da rede)]
+    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    class A cor0
+    class B cor1
+    class C cor2
+    class D cor3
 ```
 
 Camadas independentes: a regra de negócio não conhece a tela. O programa fica numa **pasta comum
@@ -178,6 +267,7 @@ se alguém está editando um pedido, o colega vê quem é e espera. A trava solt
 programa de quem editava fechar ou parar de responder.
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
 flowchart TB
     subgraph Rede[Pasta comum da rede]
       EXE[Programa] --- DB[(Banco SQLite<br/>journal tradicional + busy_timeout)]
@@ -185,6 +275,19 @@ flowchart TB
     V1[Vendedor 1] --> EXE
     V2[Vendedor 2] --> EXE
     V3[Vendedor 3] --> EXE
+    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
+    class EXE cor0
+    class DB cor1
+    class V1 cor2
+    class V2 cor3
+    class V3 cor4
 ```
 
 | Tecnologia | Aplicação no projeto |
@@ -197,9 +300,12 @@ flowchart TB
 | **Ruff** | Padronização do código |
 | **Claude Code** | Desenvolvimento assistido por IA, passo a passo |
 
+<img width="100%" src="docs/img/cd_pt_sec_8.svg" alt=""/>
+
 ## 🗃️ Modelo de dados
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
 erDiagram
     CLIENTES ||--o{ PEDIDOS : "faz"
     CLIENTES ||--o{ PLANOS : "pede"
@@ -250,6 +356,8 @@ erDiagram
 
 Exclusão é **lógica**: o registro ganha a data de exclusão e vai para a Lixeira.
 
+<img width="100%" src="docs/img/cd_pt_sec_9.svg" alt=""/>
+
 ## 🛠️ Como foi desenvolvido
 
 - Desenvolvimento **assistido por IA (Claude Code)**, uma etapa por vez, com branch e pull request.
@@ -284,6 +392,8 @@ Exclusão é **lógica**: o registro ganha a data de exclusão e vai para a Lixe
 
 </details>
 
+<img width="100%" src="docs/img/cd_pt_sec_10.svg" alt=""/>
+
 ## 📁 Estrutura do repositório
 
 ```
@@ -295,6 +405,8 @@ tests/           testes automáticos (regras, banco e janela)
 docs/telas/      fotos com dados fictícios
 ```
 
+<img width="100%" src="docs/img/cd_pt_sec_11.svg" alt=""/>
+
 ## 💼 Competências
 
 Python · Interfaces desktop com Qt · SQLite em rede · Testes automáticos ·
@@ -303,3 +415,7 @@ Git e GitHub · Desenvolvimento com IA
 ---
 
 <p align="center"><b>Um programa feito a partir de quem vai usar: menos planilhas espalhadas, mais prazos cumpridos.</b></p>
+
+<p align="center">
+  <img width="100%" src="docs/img/cd_rodape.svg" alt=""/>
+</p>
