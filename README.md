@@ -69,32 +69,9 @@ acompanhamento dos prazos dependia de cada um lembrar de olhar a sua.
 | Duas pessoas mexendo na mesma linha da planilha | **Trava por pedido/plano**: o colega vê quem está editando | Nada se perde por gravação em cima |
 | Linha apagada sem querer sumia para sempre | **Lixeira** com restaurar e excluir de vez | Exclusão segura |
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-mindmap
-  root((Central de Pedidos))
-    Agenda
-      Calendário do mês
-      Cores pelo prazo
-      Atrasados e próximos 7 dias
-      Total de kg por dia
-    Pedidos
-      Vários itens por pedido
-      Rolo ou chapa com medidas
-      Entregas e saldo automático
-      Preço do kg por item
-    Planos de corte
-      Bobina mãe
-      Lote e item
-      Marcação de crítico
-    Equipe
-      Nome automático
-      Filtro por vendedor
-      Trava por registro
-      Lixeira
-    Para cada pessoa
-      Modo claro e escuro
-```
+<p align="center">
+  <img src="docs/img/mm_README_1.svg" alt="Diagrama 1"/>
+</p>
 
 **Objetivos:** dar a toda a equipe a mesma visão dos compromissos, reduzir atrasos esquecidos e
 tirar trabalho repetitivo de quem vende.
@@ -209,86 +186,26 @@ tirar trabalho repetitivo de quem vende.
 
 ## 🎨 Como a agenda decide a cor
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart TD
-    A[Registro com prazo] --> B{Tudo entregue<br/>ou atendido?}
-    B -- sim --> V[🟢 Verde: entregue]
-    B -- não --> C{Prazo já passou?}
-    C -- sim --> R[🔴 Vermelho: atrasado]
-    C -- não --> D{Vence hoje<br/>ou amanhã?}
-    D -- sim --> Y[🟡 Amarelo: atenção]
-    D -- não --> N[Neutro: no prazo]
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class A cor0
-    class B cor1
-    class V cor2
-    class C cor3
-    class R cor4
-    class D cor5
-    class Y cor6
-    class N cor7
-```
+<p align="center">
+  <img src="docs/img/mm_README_2.svg" alt="Diagrama 2"/>
+</p>
 
 <img width="100%" src="docs/img/cd_pt_sec_7.svg" alt=""/>
 
 ## 🏗️ Arquitetura
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart LR
-    A[Interface<br/>PySide6] --> B[Regras<br/>prazos, saldo, agenda, vendedor]
-    B --> C[Dados<br/>repositório SQLite]
-    C --> D[(Banco na<br/>pasta da rede)]
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class A cor0
-    class B cor1
-    class C cor2
-    class D cor3
-```
+<p align="center">
+  <img src="docs/img/mm_README_3.svg" alt="Diagrama 3"/>
+</p>
 
 Camadas independentes: a regra de negócio não conhece a tela. O programa fica numa **pasta comum
 da rede**, sem servidor, e os vendedores gravam ao mesmo tempo — com uma trava **por pedido**:
 se alguém está editando um pedido, o colega vê quem é e espera. A trava solta sozinha se o
 programa de quem editava fechar ou parar de responder.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart TB
-    subgraph Rede[Pasta comum da rede]
-      EXE[Programa] --- DB[(Banco SQLite<br/>journal tradicional + busy_timeout)]
-    end
-    V1[Vendedor 1] --> EXE
-    V2[Vendedor 2] --> EXE
-    V3[Vendedor 3] --> EXE
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class EXE cor0
-    class DB cor1
-    class V1 cor2
-    class V2 cor3
-    class V3 cor4
-```
+<p align="center">
+  <img src="docs/img/mm_README_4.svg" alt="Diagrama 4"/>
+</p>
 
 | Tecnologia | Aplicação no projeto |
 |---|---|
@@ -304,55 +221,9 @@ flowchart TB
 
 ## 🗃️ Modelo de dados
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-erDiagram
-    CLIENTES ||--o{ PEDIDOS : "faz"
-    CLIENTES ||--o{ PLANOS : "pede"
-    PEDIDOS ||--|{ ITENS_PEDIDO : "tem"
-    TRAVAS }o--|| PEDIDOS : "protege"
-    TRAVAS }o--|| PLANOS : "protege"
-    PEDIDOS {
-        date data
-        text cliente
-        text numero
-        text vendedor
-        bool atendido
-        datetime excluido_em
-    }
-    ITENS_PEDIDO {
-        text codigo
-        text tipo
-        real espessura
-        real largura
-        real comprimento
-        real quantidade
-        real estoque
-        date prazo
-        real entrega1
-        real entrega2
-        real preco_kg
-    }
-    PLANOS {
-        date data
-        text cliente
-        text item
-        text lote
-        text descricao
-        text bobina_mae
-        text quantidade
-        date entrega
-        bool critico
-        bool atendido
-    }
-    TRAVAS {
-        text tipo
-        int registro
-        text quem
-        text pc
-        datetime sinal_em
-    }
-```
+<p align="center">
+  <img src="docs/img/mm_README_5.svg" alt="Diagrama 5"/>
+</p>
 
 Exclusão é **lógica**: o registro ganha a data de exclusão e vai para a Lixeira.
 

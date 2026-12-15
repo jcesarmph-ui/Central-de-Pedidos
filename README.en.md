@@ -70,32 +70,9 @@ tracking deadlines depended on each person remembering to check their own sheet.
 | Two people editing the same spreadsheet row | **Lock per order/plan**: the colleague sees who is editing | Nothing is lost to overwriting |
 | A row deleted by accident disappeared forever | **Recycle bin** with restore and permanent delete | Safe deletion |
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-mindmap
-  root((Order Hub))
-    Calendar
-      Month calendar
-      Colors by deadline
-      Overdue and next 7 days
-      Total kg per day
-    Orders
-      Several items per order
-      Roll or sheet with dimensions
-      Deliveries and automatic balance
-      Price per kg per item
-    Cutting plans
-      Mother coil
-      Lot and item
-      Critical flag
-    Team
-      Automatic name
-      Filter by salesperson
-      Lock per record
-      Recycle bin
-    For each person
-      Light and dark mode
-```
+<p align="center">
+  <img src="docs/img/mm_README_en_1.svg" alt="Diagram 1"/>
+</p>
 
 **Goals:** give the whole team the same view of commitments, reduce forgotten overdue items and
 take repetitive work off the sales staff.
@@ -210,86 +187,26 @@ take repetitive work off the sales staff.
 
 ## 🎨 How the calendar decides the color
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart TD
-    A[Record with deadline] --> B{Everything delivered<br/>or fulfilled?}
-    B -- yes --> V[🟢 Green: delivered]
-    B -- no --> C{Deadline already passed?}
-    C -- yes --> R[🔴 Red: overdue]
-    C -- no --> D{Due today<br/>or tomorrow?}
-    D -- yes --> Y[🟡 Yellow: attention]
-    D -- no --> N[Neutral: on schedule]
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class A cor0
-    class B cor1
-    class V cor2
-    class C cor3
-    class R cor4
-    class D cor5
-    class Y cor6
-    class N cor7
-```
+<p align="center">
+  <img src="docs/img/mm_README_en_2.svg" alt="Diagram 2"/>
+</p>
 
 <img width="100%" src="docs/img/cd_en_sec_7.svg" alt=""/>
 
 ## 🏗️ Architecture
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart LR
-    A[Interface<br/>PySide6] --> B[Rules<br/>deadlines, balance, calendar, salesperson]
-    B --> C[Data<br/>SQLite repository]
-    C --> D[(Database in the<br/>network folder)]
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class A cor0
-    class B cor1
-    class C cor2
-    class D cor3
-```
+<p align="center">
+  <img src="docs/img/mm_README_en_3.svg" alt="Diagram 3"/>
+</p>
 
 Independent layers: the business rules know nothing about the screen. The program lives in a
 **shared network folder**, with no server, and the salespeople write at the same time — with a
 lock **per order**: if someone is editing an order, the colleague sees who it is and waits. The
 lock is released automatically if the editor's program closes or stops responding.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-flowchart TB
-    subgraph Rede[Shared network folder]
-      EXE[Program] --- DB[(SQLite database<br/>traditional journal + busy_timeout)]
-    end
-    V1[Salesperson 1] --> EXE
-    V2[Salesperson 2] --> EXE
-    V3[Salesperson 3] --> EXE
-    classDef cor0 fill:#1f6feb,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor1 fill:#8957e5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor2 fill:#2ea043,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor3 fill:#db2777,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor4 fill:#0ea5a5,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor5 fill:#f59e0b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor6 fill:#ef4444,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    classDef cor7 fill:#64748b,stroke:#ffffff,stroke-width:1.5px,color:#ffffff
-    class EXE cor0
-    class DB cor1
-    class V1 cor2
-    class V2 cor3
-    class V3 cor4
-```
+<p align="center">
+  <img src="docs/img/mm_README_en_4.svg" alt="Diagram 4"/>
+</p>
 
 | Technology | Use in the project |
 |---|---|
@@ -305,55 +222,9 @@ flowchart TB
 
 ## 🗃️ Data model
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1f6feb','primaryTextColor':'#ffffff','primaryBorderColor':'#ffffff','lineColor':'#d4a373','secondaryColor':'#8957e5','tertiaryColor':'#2ea043','fontSize':'15px','cScale0':'#1f6feb','cScale1':'#8957e5','cScale2':'#2ea043','cScale3':'#db2777','cScale4':'#0ea5a5','cScale5':'#f59e0b','cScale6':'#ef4444','cScale7':'#64748b','cScaleLabel0':'#fff','cScaleLabel1':'#fff','cScaleLabel2':'#fff','cScaleLabel3':'#fff','cScaleLabel4':'#fff','cScaleLabel5':'#fff','cScaleLabel6':'#fff','cScaleLabel7':'#fff'}}}%%
-erDiagram
-    CLIENTES ||--o{ PEDIDOS : "places"
-    CLIENTES ||--o{ PLANOS : "requests"
-    PEDIDOS ||--|{ ITENS_PEDIDO : "has"
-    TRAVAS }o--|| PEDIDOS : "protects"
-    TRAVAS }o--|| PLANOS : "protects"
-    PEDIDOS {
-        date data
-        text cliente
-        text numero
-        text vendedor
-        bool atendido
-        datetime excluido_em
-    }
-    ITENS_PEDIDO {
-        text codigo
-        text tipo
-        real espessura
-        real largura
-        real comprimento
-        real quantidade
-        real estoque
-        date prazo
-        real entrega1
-        real entrega2
-        real preco_kg
-    }
-    PLANOS {
-        date data
-        text cliente
-        text item
-        text lote
-        text descricao
-        text bobina_mae
-        text quantidade
-        date entrega
-        bool critico
-        bool atendido
-    }
-    TRAVAS {
-        text tipo
-        int registro
-        text quem
-        text pc
-        datetime sinal_em
-    }
-```
+<p align="center">
+  <img src="docs/img/mm_README_en_5.svg" alt="Diagram 5"/>
+</p>
 
 Deletion is **logical**: the record receives a deletion date and goes to the Recycle bin.
 
